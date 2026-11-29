@@ -29,3 +29,8 @@ Open http://localhost:5173
 
 If no Gemini key is configured, the roadmap endpoint returns a clearly labelled demo fallback. Career Twin figures are illustrative estimates, not job predictions.
 
+## Demo Video
+
+Watch the PathPilot AI project demonstration:
+
+[Click here to watch the Demo Video](https://drive.google.com/file/d/1LUBzIsajUrTt2SiRmSiatpKnd1hYlvSI/view?usp=sharing)
